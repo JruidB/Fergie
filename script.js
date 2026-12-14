@@ -70,7 +70,7 @@
         canvas.toggleClass('hand', seed.hover(x, y));
     });
 
-     // --- PEGA EL CÓDIGO NUEVO AQUÍ ---
+    
     $(document).keydown(function(e) {
         if (e.keyCode == 13) {
             if (hold) {
@@ -140,7 +140,7 @@
 
     var textAnimate = eval(Jscex.compile("async", function () {
         var together = new Date();
-        together.setFullYear(2024, 12, 25);
+        together.setFullYear(2024, 25,12);
         together.setHours(0);
         together.setMinutes(0);
         together.setSeconds(0);
